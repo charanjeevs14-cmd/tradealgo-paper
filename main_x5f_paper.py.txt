@@ -1,0 +1,11 @@
+
+import os
+from dotenv import load_dotenv
+load_dotenv()
+
+print("=== Paper Trade Deployment ===")
+print("Mode: PAPER - No Real Money")
+print(f"Telegram: {'Configured' if os.getenv('TELEGRAM_BOT_TOKEN') else 'Mock Mode'}")
+
+# Run paper bot
+exec(open('Dhan_Paper_Trade_Bot.py').read())
